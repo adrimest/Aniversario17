@@ -549,7 +549,7 @@
 
           <div class="mt-3 flex items-center justify-between gap-3">
             <span id="estado-audio-cancion" class="text-[11px] text-rosaPalo/80 truncate">
-              Modo vista previa listo (puedes conectar tu .mp3 o subir audio)
+              Sube o conecta tu audio desde el modo editable
             </span>
 
             <button
@@ -700,7 +700,7 @@
           <audio id="audio-voz" preload="metadata"></audio>
 
           <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-suave">
-            <span id="estado-audio-voz">Simulación lista (o carga tu .mp3 / .m4a)</span>
+            <span id="estado-audio-voz">Sube o conecta tu nota de voz desde el modo editable</span>
             <label class="inline-flex items-center gap-1.5 cursor-pointer rounded-full bg-white px-3 py-1.5 text-borgoña font-semibold border border-rosaSuave hover:bg-crema transition">
               <span>Cargar Audio</span>
               <input
@@ -809,110 +809,82 @@
     // Datos iniciales por defecto
     const DATOS_POR_DEFECTO = {
       mostrarBotonEditarEnExportacion: false,
-      nombrePortada: "Para Adriana",
-      frasePortada: "“Preparé este pequeño rincón con nuestros recuerdos favoritos, nuestra historia y una última sorpresa para ti.”",
-      nombresPareja: "Adriana & Esteban",
-      fechaInicio: "2016-12-17T00:00",
-      etiquetaFecha: "Juntos desde el 17 de Diciembre de 2016",
+      nombrePortada: "Para ti",
+      frasePortada: "“Un rincón especial creado para celebrar nuestra historia y guardar nuestros mejores momentos.”",
+      nombresPareja: "Tú & Yo",
+      fechaInicio: "2023-01-01T00:00",
+      etiquetaFecha: "Nuestra fecha especial",
       cancion: {
-        titulo: "La Canción de los Dos",
-        artista: "Artista Especial",
-        portada: "https://placehold.co/200x200/F3D2CC/7A283A?text=Nuestra+Cancion",
+        titulo: "Nuestra canción",
+        artista: "Artista",
+        portada: "https://placehold.co/200x200/F3D2CC/7A283A?text=Cancion",
         url: "",
         duracionSimuladaSegundos: 30
       },
       voz: {
-        remitente: "De Adrian",
-        descripcion: "“Un audio corto para escucharlo en voz baja y recordar lo mucho que te amo.”",
+        remitente: "Nota de voz",
+        descripcion: "“Un mensaje especial para escuchar cuando quieras.”",
         url: ""
       },
       fotos: [
         {
-          imagen: "https://placehold.co/800x600/F3D2CC/7A283A?text=Primer+Recuerdo",
-          fecha: "14 de febrero de 2023",
-          pie: "El inicio de nuestra historia y una de mis fotos favoritas contigo."
+          imagen: "https://placehold.co/800x600/F3D2CC/7A283A?text=Foto+1",
+          fecha: "Fecha del recuerdo",
+          pie: "Escribe aquí la historia de esta foto desde el modo editable."
         },
         {
-          imagen: "https://placehold.co/800x600/E8B8B0/571927?text=Tarde+de+Risas",
-          fecha: "Julio de 2023",
-          pie: "Esa tarde donde nos reímos hasta que nos dolió el estómago."
-        },
-        {
-          imagen: "https://placehold.co/800x600/F7EAE4/7A283A?text=Viaje+Juntos",
-          fecha: "Diciembre de 2024",
-          pie: "Conocer lugares nuevos a tu lado hace que todo sea más bonito."
-        },
-        {
-          imagen: "https://placehold.co/800x600/FCECE8/571927?text=Hoy+y+Siempre",
-          fecha: "Aniversario",
-          pie: "Celebrando lo que somos y todo lo que aún nos falta por vivir."
+          imagen: "https://placehold.co/800x600/E8B8B0/571927?text=Foto+2",
+          fecha: "Fecha del recuerdo",
+          pie: "Agrega o cambia tus fotos y textos cuando quieras."
         }
       ],
       cartaParrafos: [
-        "Mi amor,",
-        "Si estás leyendo esto es porque quería regalarte algo diferente, algo que guardara un pedacito de lo que hemos construido juntos y que puedas volver a abrir cuando quieras sonreír.",
-        "Gracias por cada risa compartida, por la calma de tus abrazos, por acompañarme en los días buenos y también en los complicados. Contigo aprendí que hogar no es solo un lugar, sino la persona con la que compartes el camino.",
-        "Ojalá que dentro de muchos años volvamos a ver esta página y recordemos con la misma emoción todo lo que hemos vivido."
+        "Hola,",
+        "Escribe aquí tu carta de aniversario o dedicatoria personal desde el panel de edición."
       ],
-      cartaFirma: "Con todo mi amor,\nAdrian ♥",
+      cartaFirma: "Con cariño",
       historia: [
         {
-          fecha: "Febrero 2023",
-          titulo: "El día que todo empezó",
-          descripcion: "Una conversación que se alargó más de lo planeado y marcó el comienzo de todo."
+          fecha: "Etapa 1",
+          titulo: "Primer momento",
+          descripcion: "Describe aquí un momento importante de su historia."
         },
         {
-          fecha: "Agosto 2023",
-          titulo: "Nuestra primera gran aventura",
-          descripcion: "Improvisamos planes, tomamos decenas de fotos y descubrimos cuánto disfrutamos estar juntos."
-        },
-        {
-          fecha: "Hoy",
-          titulo: "Un nuevo año de amor",
-          descripcion: "Siguiendo eligiendo cada día con cariño, paciencia y complicidad."
+          fecha: "Etapa 2",
+          titulo: "Nuevo capítulo",
+          descripcion: "Edita o agrega más etapas desde la web."
         }
       ],
       lugares: [
         {
-          nombre: "El café de nuestra primera cita",
-          fecha: "Febrero 2023",
-          direccion: "Centro Histórico",
-          nota: "Ahí estuvimos horas hablando sin darnos cuenta de cómo pasaba el tiempo."
+          nombre: "Lugar especial 1",
+          fecha: "Fecha",
+          direccion: "Ubicación",
+          nota: "Escribe aquí qué hace especial este lugar."
         },
         {
-          nombre: "El mirador al atardecer",
-          fecha: "Octubre 2023",
-          direccion: "Mirador del Valle",
-          nota: "El cielo se pintó de colores y sentí que todo estaba en su lugar."
-        },
-        {
-          nombre: "Nuestro rincón favorito en la playa",
-          fecha: "Enero 2025",
-          direccion: "Costa del Pacífico",
-          nota: "Caminar descalzos escuchando las olas fue uno de los mejores regalos."
+          nombre: "Lugar especial 2",
+          fecha: "Fecha",
+          direccion: "Ubicación",
+          nota: "Agrega más lugares desde el modo editable."
         }
       ],
       quiz: [
         {
-          pregunta: "¿Dónde fue nuestro primer recuerdo inolvidable juntos?",
-          opciones: ["En un café tranquilo", "En un concierto", "En el aeropuerto"],
+          pregunta: "Escribe aquí tu primera pregunta",
+          opciones: ["Opción 1", "Opción 2", "Opción 3"],
           correcta: 0
         },
         {
-          pregunta: "¿Cuál es uno de nuestros planes favoritos cuando no queremos salir?",
-          opciones: ["Ver películas y pedir comida rica", "Armar un rompecabezas de 5,000 piezas", "Limpiar el clóset"],
-          correcta: 0
-        },
-        {
-          pregunta: "¿Qué es lo que más me gusta de estar contigo?",
-          opciones: ["La naturalidad y las risas de cada día", "Madrugar los domingos", "Hacer filas largas"],
+          pregunta: "Escribe aquí tu segunda pregunta",
+          opciones: ["Opción 1", "Opción 2", "Opción 3"],
           correcta: 0
         }
       ],
       vale: {
-        titulo: "Vale Especial de Aniversario",
-        premio: "Una cena romántica y escapada de fin de semana juntos",
-        nota: "Válido cuando tú digas. ¡Prepara las ganas de disfrutar!"
+        titulo: "Vale Especial",
+        premio: "Escribe aquí tu sorpresa o vale final",
+        nota: "Personaliza este mensaje desde el modo editable."
       }
     };
 
@@ -1365,7 +1337,16 @@
 
     // Generar HTML completo actualizado con los datos actuales embebidos
     function construirHTMLActualizado() {
-      const estadoSerializado = JSON.stringify(estado, null, 2).replace(/<\/script>/gi, "<\\/script>");
+      const estadoExport = clonarDatos(estado);
+      // Limpiar URLs temporales blob: que solo funcionan en este navegador/sesión
+      if (typeof estadoExport.cancion?.url === "string" && estadoExport.cancion.url.startsWith("blob:")) {
+        estadoExport.cancion.url = "";
+      }
+      if (typeof estadoExport.voz?.url === "string" && estadoExport.voz.url.startsWith("blob:")) {
+        estadoExport.voz.url = "";
+      }
+
+      const estadoSerializado = JSON.stringify(estadoExport, null, 2).replace(/<\/script>/gi, "<\\/script>");
       const clonDoc = document.documentElement.cloneNode(true);
 
       // Asegurar que la portada inicial aparezca al abrir el archivo exportado
@@ -1391,7 +1372,7 @@
         panelExport.classList.remove("flex");
       }
       if (btnEditarExport) {
-        btnEditarExport.classList.toggle("hidden", !estado.mostrarBotonEditarEnExportacion);
+        btnEditarExport.classList.toggle("hidden", !estadoExport.mostrarBotonEditarEnExportacion);
       }
       if (quizExport) {
         quizExport.classList.remove("hidden");
@@ -1399,10 +1380,10 @@
       if (valeExport) {
         valeExport.classList.add("hidden");
       }
-      if (Array.isArray(estado.quiz) && estado.quiz.length > 0) {
-        const primeraPregunta = estado.quiz[0];
+      if (Array.isArray(estadoExport.quiz) && estadoExport.quiz.length > 0) {
+        const primeraPregunta = estadoExport.quiz[0];
         if (progresoQuizExport) {
-          progresoQuizExport.textContent = `Pregunta 1 de ${estado.quiz.length}`;
+          progresoQuizExport.textContent = `Pregunta 1 de ${estadoExport.quiz.length}`;
         }
         if (mensajeQuizExport) {
           mensajeQuizExport.textContent = "";
